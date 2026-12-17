@@ -141,7 +141,12 @@ export interface PopupProps extends PopupOptions {
  */
 export function Popup({ children, ...options }: PopupProps) {
   const marker = useContext(MarkerInstanceContext);
-  const [content] = useState(() => document.createElement('div'));
+  const [content] = useState(() => {
+    const element = document.createElement('div');
+    // Let the children lay out as direct children of Leaflet's popup content node.
+    element.style.display = 'contents';
+    return element;
+  });
   const initialOptions = useRef(options);
 
   useEffect(() => {
