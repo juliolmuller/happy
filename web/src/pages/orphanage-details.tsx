@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { FiClock, FiInfo } from 'react-icons/fi';
-import { MapContainer, Marker, TileLayer } from 'react-leaflet';
 import { useParams } from 'react-router';
 
-import { NavBar } from '~/components';
+import { MapContainer, Marker, NavBar, TileLayer } from '~/components';
 import { mapIcon } from '~/components/utils';
 import { apiClient } from '~/services/api';
 import '~/styles/pages/orphanage-details.scss';

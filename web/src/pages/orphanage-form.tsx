@@ -1,10 +1,9 @@
 import { type LeafletMouseEvent } from 'leaflet';
 import { type ChangeEvent, type FormEvent, useState } from 'react';
 import { FiPlus } from 'react-icons/fi';
-import { MapContainer, Marker, TileLayer } from 'react-leaflet';
 import { useNavigate } from 'react-router';
 
-import { MapContext, NavBar } from '~/components';
+import { MapContainer, MapContext, Marker, NavBar, TileLayer } from '~/components';
 import { mapIcon } from '~/components/utils';
 import { apiClient } from '~/services/api';
 import '~/styles/pages/orphanage-form.scss';
