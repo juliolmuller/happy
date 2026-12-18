@@ -8,7 +8,7 @@ on:
 
 env:
   HUSKY: 0
-  NODE_VERSION: lts/*
+  NODE_VERSION: 24 # lts/* moved to Node 26, where semantic-release/github fails with "invalid onRequestStart method"
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 jobs:
